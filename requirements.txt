@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+earthengine-api
+streamlit
+pandas
+requests
